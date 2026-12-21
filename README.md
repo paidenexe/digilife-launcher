@@ -11,14 +11,13 @@
 
 **[ 🇩🇪 Deutsch ](#-deutsch--übersicht--installation) · [ 🇬🇧 English ](#-english--overview--installation) · [ 📦 Download (Releases) ](https://github.com/paidenexe/digilife-launcher/releases)**
 
-<!-- Optional: Hier später Screenshots nebeneinander einfügen, z.B.:
+
 <p align="center">
   <img src="screenshots/home.png" width="24%" />
   <img src="screenshots/stats.png" width="24%" />
-  <img src="screenshots/dex.png" width="24%" />
-  <img src="screenshots/patrol.png" width="24%" />
+  <img src="screenshots/egg.png" width="24%" />
+  <img src="screenshots/fight.png" width="24%" />
 </p>
--->
 
 ---
 
