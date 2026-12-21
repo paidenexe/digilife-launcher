@@ -1,0 +1,47 @@
+name: "💡 Feature & Balancing Feedback"
+description: "Teile Ideen, UI-Verbesserungen oder Balancing-Vorschläge / Suggest features, QoL tweaks, or gameplay balancing"
+title: "[FEEDBACK] "
+labels: ["enhancement", "feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Feedback zum Alltags-Pacing, Kampf-Balancing oder Launcher-Komfort hilft enorm in der Beta! (Deutsch oder Englisch)
+        *Feedback on daily pacing, combat balancing, or launcher ergonomics is super valuable during Beta! (German or English)*
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: "Kategorie / Category"
+      options:
+        - "Gameplay & Tages-Balancing (Hunger, Schritte, Gewicht, Reifezeiten)"
+        - "Kampf, DigiPatrol 2.0 & DataCross"
+        - "Launcher-Alltag, Top-Widget & App-Drawer"
+        - "Digidex, Stammbäume & Animationen / Living World"
+        - "UI / UX & Qualitätsverbesserung (QoL)"
+        - "Sonstiges / Other"
+    validations:
+      required: true
+
+  - type: input
+    id: app_version
+    attributes:
+      label: "Getestete Version / Tested Version"
+      value: "v0.9.1217 [BabyI]"
+    validations:
+      required: false
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "Dein Vorschlag / Your Idea or Balancing Feedback"
+      description: "Beschreibe kurz deine Idee oder welche Mechanik sich zu schnell/zu langsam/unpraktisch anfühlt."
+      placeholder: "Was möchtest du vorschlagen oder anpassen? / What would you like to see or tweak?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: "Hintergrund / Spielsituation (Optional)"
+      description: "Auf welcher Stufe (z. B. Rookie, Mega+) oder bei welchem Tagespensum (Schritte/Tag) ist dir der Punkt aufgefallen?"
