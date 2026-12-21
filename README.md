@@ -47,7 +47,11 @@
 ### Installation & Update-Anleitung (DE)
 
 1. **APK herunterladen & installieren:**
-   * Lade **`digilife-launcher-v0.9.1217-BabyI.apk`** aus dem Bereich **[Releases](https://github.com/paidenexe/digilife-launcher/releases)** herunter und installiere die APK auf deinem Android-Gerät (**Android 8.0 / API 26 oder neuer**).
+   * Lade **`digilife-launcher-v0.9.1217-BabyI.apk`** aus dem Bereich **[Releases](https://github.com/paidenexe/digilife-launcher/releases)** herunter und öffne die Datei auf deinem Android-Gerät (**Android 8.0 / API 26 oder neuer**).
+   * **Unbekannte Apps zulassen:** Falls Android beim Öffnen der APK danach fragt, erlaube deinem Browser oder Dateimanager einmalig **„Unbekannte Apps installieren“** (*„Dieser Quelle vertrauen“*).
+   * **Google Play Protect (Wichtig bei Blockierung):** Da DigiLife OS ein vollwertiger Launcher mit System-Berechtigungen und neuem Community-Zertifikat außerhalb des Play Stores ist, blockiert **Google Play Protect** die Installation auf aktuellen Android-Geräten häufig komplett (auch ohne *„Trotzdem installieren“*-Option).
+     * **Lösung:** Öffne den **Google Play Store** → tippe oben rechts auf dein **Profilbild** → **Play Protect** → oben rechts auf das **Zahnrad-Symbol ⚙️** und **pausiere / deaktiviere** *„Apps mit Play Protect scannen“* kurz für die Installation. *(Direkt nach der Installation kannst du Play Protect wieder aktivieren).*
+   * **Samsung-Geräte (One UI 6+):** Falls zusätzlich Samsungs *„Automatische Sperre“ (Auto Blocker)* aktiv ist, deaktiviere diese kurz unter *Android-Einstellungen → Sicherheit und Datenschutz → Automatische Sperre*.
 2. **Als Startbildschirm festlegen:**
    * Drücke die Home-Taste oder öffne *Android-Einstellungen → Apps → Standard-Apps → Start-App* und wähle **DigiLife Launcher**.
    * *Optional:* Aktiviere unter `[10. SETTINGS] → 4. SYSTEM & DIENSTE → [ SPERRBILDSCHIRM LIVE-WALLPAPER ]` zusätzlich das Live-Wallpaper für das Sperrbildschirm-Lite-HUD.
@@ -105,8 +109,12 @@
 
 ### Installation & Update Guide (EN)
 
-1. **Download & Install:**
-   * Grab **`digilife-launcher-v0.9.1217-BabyI.apk`** from **[Releases](https://github.com/paidenexe/digilife-launcher/releases)** and install it on your Android device (**Android 8.0 / API 26 or higher**).
+1. **Download & Install APK:**
+   * Download **`digilife-launcher-v0.9.1217-BabyI.apk`** from the **[Releases](https://github.com/paidenexe/digilife-launcher/releases)** section and open it on your Android device (**Android 8.0 / API 26 or newer**).
+   * **Install Unknown Apps:** When prompted, grant your browser or file manager the **"Install unknown apps"** permission (*"Allow from this source"*).
+   * **Google Play Protect (Important if blocked):** Because DigiLife OS is a full home launcher requesting system-level permissions with a new community developer certificate outside the Play Store, **Google Play Protect** on recent Android versions may completely block the installation (without showing an *"Install anyway"* option).
+     * **How to install:** Open the **Google Play Store** → tap your **Profile icon** (top right) → **Play Protect** → tap the **Settings gear ⚙️** (top right) and **pause / turn off** *"Scan apps with Play Protect"* during installation. *(You can turn Play Protect right back on once installed).*
+   * **Samsung Devices (One UI 6+):** If Samsung's *"Auto Blocker"* is enabled, temporarily turn it off under *Android Settings → Security and privacy → Auto Blocker*.
 2. **Set as Default Home App:**
    * Press your Home button or go to *Android Settings → Apps → Default apps → Home app* and select **DigiLife Launcher**.
    * *Optional:* Enable `[10. SETTINGS] → 4. SYSTEM & SERVICES → [ LOCKSCREEN LIVE WALLPAPER ]` to activate the Lockscreen Lite HUD.
