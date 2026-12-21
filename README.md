@@ -47,7 +47,7 @@
 ### Installation & Update-Anleitung (DE)
 
 1. **APK herunterladen & installieren:**
-   * Lade **`digilife-launcher-v0.9.1217-BabyI.apk`** aus dem Bereich **[Releases](../../releases)** herunter und installiere die APK auf deinem Android-Gerät (**Android 8.0 / API 26 oder neuer**).
+   * Lade **`digilife-launcher-v0.9.1217-BabyI.apk`** aus dem Bereich **[Releases](https://github.com/paidenexe/digilife-launcher/releases)** herunter und installiere die APK auf deinem Android-Gerät (**Android 8.0 / API 26 oder neuer**).
 2. **Als Startbildschirm festlegen:**
    * Drücke die Home-Taste oder öffne *Android-Einstellungen → Apps → Standard-Apps → Start-App* und wähle **DigiLife Launcher**.
    * *Optional:* Aktiviere unter `[10. SETTINGS] → 4. SYSTEM & DIENSTE → [ SPERRBILDSCHIRM LIVE-WALLPAPER ]` zusätzlich das Live-Wallpaper für das Sperrbildschirm-Lite-HUD.
@@ -106,7 +106,7 @@
 ### Installation & Update Guide (EN)
 
 1. **Download & Install:**
-   * Grab **`digilife-launcher-v0.9.1217-BabyI.apk`** from **[Releases](../../releases)** and install it on your Android device (**Android 8.0 / API 26 or higher**).
+   * Grab **`digilife-launcher-v0.9.1217-BabyI.apk`** from **[Releases](https://github.com/paidenexe/digilife-launcher/releases)** and install it on your Android device (**Android 8.0 / API 26 or higher**).
 2. **Set as Default Home App:**
    * Press your Home button or go to *Android Settings → Apps → Default apps → Home app* and select **DigiLife Launcher**.
    * *Optional:* Enable `[10. SETTINGS] → 4. SYSTEM & SERVICES → [ LOCKSCREEN LIVE WALLPAPER ]` to activate the Lockscreen Lite HUD.
