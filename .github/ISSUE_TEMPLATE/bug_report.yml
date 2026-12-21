@@ -1,0 +1,79 @@
+name: "🐛 Bug Report / Fehlermeldung"
+description: "Melde einen Fehler oder unerwartetes Verhalten in DigiLife OS / Report a bug or unexpected behavior"
+title: "[BUG] "
+labels: ["bug", "beta"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke fürs Testen der **DigiLife OS Beta**! Bitte fülle die folgenden Felder kurz aus (Deutsch oder Englisch).
+        *Thanks for testing the **DigiLife OS Beta**! Please fill out the fields below (German or English).*
+
+  - type: input
+    id: app_version
+    attributes:
+      label: "App-Version / App Version"
+      description: "Zu finden unter `[10. SETTINGS] → 7. APP-INFO`"
+      value: "v0.9.1217 [BabyI]"
+    validations:
+      required: true
+
+  - type: input
+    id: device
+    attributes:
+      label: "Gerät & Hersteller / Device Model"
+      placeholder: "z. B. Google Pixel 8, Samsung Galaxy S23, Nothing Phone (2)..."
+    validations:
+      required: true
+
+  - type: input
+    id: android_version
+    attributes:
+      label: "Android-Version / Android OS"
+      placeholder: "z. B. Android 14 (One UI 6.1), Android 15..."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: "Betroffener Bereich / Affected Area"
+      options:
+        - "Homescreen / App-Drawer / Top-Widget"
+        - "Pflege, Gewicht (MB), Schlaf & Krankheit / Care & Health"
+        - "Training & Digitation (inkl. X-Virus / Jogress)"
+        - "DigiPatrol 2.0 & Kampfsystem / Battles & History"
+        - "DataCross (Bluetooth LE / QR-Code)"
+        - "Live-Wallpaper & Sperrbildschirm-Lite / Lockscreen"
+        - "Settings, Sprache (DE/EN) & JSON-Backup"
+        - "Sonstiges / Other"
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Schritte zum Reproduzieren / Steps to Reproduce"
+      description: "Wie lässt sich das Problem nachstellen? / How can we reproduce the issue?"
+      placeholder: |
+        1. Öffne Menü [...]
+        2. Tippe auf [...]
+        3. Fehler tritt auf...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected_actual
+    attributes:
+      label: "Erwartetes vs. Tatsächliches Verhalten / Expected vs. Actual Behavior"
+      placeholder: |
+        Erwartet / Expected: ...
+        Tatsächlich / Actual: ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: attachments
+    attributes:
+      label: "Screenshots, Kampf-Log oder Zusatzinfos (Optional)"
+      description: "Ziehe Screenshots, Screen-Recordings oder relevante Details (z. B. Digimon-Art & Stufe) einfach hier hinein."
